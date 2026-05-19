@@ -1,0 +1,410 @@
+/* Base Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    padding: 40px;
+    color: #000000;
+}
+
+/* Presentation Header */
+.presentation-header {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.presentation-header h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #000;
+}
+
+.presentation-header p {
+    font-size: 16px;
+    color: #666;
+}
+
+/* Wireframe Container */
+.wireframe-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding-bottom: 40px;
+    align-items: flex-start;
+}
+
+/* Screen Base */
+.screen {
+    width: 375px;
+    height: 812px;
+    background-color: #ffffff;
+    border: 3px solid #000000;
+    border-radius: 40px;
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+/* Screen Content Area */
+.screen-content {
+    height: 100%;
+    width: 100%;
+    overflow-y: auto;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+.screen-content::-webkit-scrollbar {
+    display: none;
+}
+
+.padding-container {
+    padding: 30px 24px;
+}
+
+.with-bottom-nav {
+    padding-bottom: 100px;
+}
+
+.center-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Typography Utilities */
+.heading-large { font-size: 28px; font-weight: bold; color: #000; }
+.heading-medium { font-size: 22px; font-weight: bold; color: #000; }
+.heading-small { font-size: 18px; font-weight: bold; color: #000; }
+.text-subtitle { font-size: 14px; color: #666; }
+.text-bold { font-weight: bold; }
+.text-center { text-align: center; }
+
+/* Spacing Utilities */
+.mt-xs { margin-top: 8px; }
+.mt-s { margin-top: 16px; }
+.mt-m { margin-top: 24px; }
+.mt-l { margin-top: 32px; }
+.mt-xl { margin-top: 48px; }
+.mt-x { margin-top: 80px; }
+.mb-l { margin-bottom: 32px; }
+
+/* 1. Splash Screen */
+.splash-screen .center-content {
+    height: 100%;
+}
+.logo-placeholder {
+    width: 120px;
+    height: 120px;
+    background-color: #e0e0e0;
+    border: 3px solid #000;
+    border-radius: 50%;
+    margin-bottom: 24px;
+}
+.app-title {
+    font-size: 36px;
+    font-weight: 800;
+    color: #000;
+}
+
+/* 2. Login Screen */
+.form-group {
+    margin-top: 24px;
+}
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #000;
+}
+.input-placeholder {
+    height: 52px;
+    border: 2px solid #000;
+    border-radius: 8px;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    color: #666;
+    font-size: 16px;
+    background-color: #f5f5f5;
+}
+.button-primary {
+    height: 52px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: bold;
+}
+.text-link {
+    font-size: 14px;
+    color: #000;
+    text-decoration: underline;
+}
+
+/* 3. Home Screen */
+.search-bar-placeholder {
+    height: 48px;
+    background-color: #e0e0e0;
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    border: 2px solid #000;
+}
+.search-icon-ph {
+    width: 16px;
+    height: 16px;
+    border: 2px solid #000;
+    border-radius: 50%;
+    margin-right: 12px;
+}
+.search-bar-placeholder span {
+    color: #333;
+    font-size: 14px;
+}
+
+.chips-container {
+    display: flex;
+    gap: 12px;
+    overflow-x: hidden;
+}
+.chip {
+    padding: 8px 16px;
+    border: 2px solid #000;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+    background-color: #f5f5f5;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+.music-card {
+    display: flex;
+    flex-direction: column;
+}
+.card-image-ph {
+    width: 100%;
+    aspect-ratio: 1;
+    background-color: #e0e0e0;
+    border: 2px solid #000;
+    margin-bottom: 8px;
+}
+.card-title {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+.card-subtitle {
+    font-size: 12px;
+    color: #666;
+}
+
+/* Bottom Nav */
+.bottom-nav {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background-color: #fff;
+    border-top: 3px solid #000;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-bottom: 16px;
+}
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+.nav-icon-ph {
+    width: 24px;
+    height: 24px;
+    background-color: #e0e0e0;
+    border: 2px solid #000;
+}
+.nav-item.active .nav-icon-ph {
+    background-color: #000;
+}
+.nav-item span {
+    font-size: 10px;
+    color: #666;
+}
+.nav-item.active span {
+    color: #000;
+    font-weight: bold;
+}
+
+/* 4. Playlist Screen */
+.header-ph {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.back-btn-ph, .down-btn-ph, .menu-btn-ph {
+    width: 24px;
+    height: 24px;
+    border: 2px solid #000;
+    border-radius: 50%;
+}
+.playlist-cover-ph {
+    width: 200px;
+    height: 200px;
+    background-color: #e0e0e0;
+    border: 2px solid #000;
+}
+.play-btn-large {
+    width: 60px;
+    height: 60px;
+    background-color: #000;
+    border-radius: 50%;
+    position: relative;
+}
+
+.song-list-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+}
+.song-img-ph {
+    width: 48px;
+    height: 48px;
+    background-color: #e0e0e0;
+    border: 2px solid #000;
+    margin-right: 16px;
+}
+.song-info {
+    flex: 1;
+}
+.song-title {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+.song-artist {
+    font-size: 14px;
+    color: #666;
+}
+
+/* 5. Music Player Screen */
+.player-header-text {
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.large-album-art-ph {
+    width: 100%;
+    aspect-ratio: 1;
+    background-color: #e0e0e0;
+    border: 2px solid #000;
+}
+.player-song-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.progress-container {
+    width: 100%;
+}
+.progress-bar {
+    height: 6px;
+    background-color: #e0e0e0;
+    border: 2px solid #000;
+    border-radius: 3px;
+    position: relative;
+}
+.progress-fill {
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    height: calc(100% + 4px);
+    width: 35%;
+    background-color: #000;
+    border: 2px solid #000;
+    border-radius: 3px;
+}
+.progress-handle {
+    position: absolute;
+    top: 50%;
+    left: 35%;
+    transform: translate(-50%, -50%);
+    width: 16px;
+    height: 16px;
+    background-color: #fff;
+    border: 3px solid #000;
+    border-radius: 50%;
+}
+.player-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 0 16px;
+}
+.control-icon-med {
+    width: 32px;
+    height: 32px;
+    border: 2px solid #000;
+    border-radius: 50%;
+}
+.control-icon-large {
+    width: 72px;
+    height: 72px;
+    background-color: #000;
+    border-radius: 50%;
+}
+
+/* 6. Profile Screen */
+.profile-img-ph {
+    width: 100px;
+    height: 100px;
+    background-color: #e0e0e0;
+    border: 3px solid #000;
+    border-radius: 50%;
+}
+.menu-list {
+    border-top: 2px solid #000;
+}
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    border-bottom: 2px solid #000;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Responsive Scaling to fit screens within laptop/desktop monitors */
+@media (max-height: 950px) {
+    .screen { zoom: 0.85; }
+}
+@media (max-height: 800px) {
+    .screen { zoom: 0.75; }
+}
+@media (max-height: 700px) {
+    .screen { zoom: 0.65; }
+}
+@media (max-height: 600px) {
+    .screen { zoom: 0.55; }
+}
